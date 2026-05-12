@@ -4,8 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="../js/clima.js" defer></script>
+    <link rel="stylesheet" href="../css/dog.css">
 </head>
-<body>
-    
+<body><div class="card">
+
+    <label for="cidade">Cidade:</label>
+    <input type="text" id="cidade">
+    <p>temperatura:</p>
+    <p id="temperatura"></p>
+    <p>temperatura maxima:</p>
+    <p id="temperaturamax"></p>
+    <p>temperatura minima:</p>
+    <p id="temperaturamin"></p>
+    <p>vento:</p>
+    <p id="vento"></p>
+    <p>umidade:</p>
+    <p id="umidade"></p>
+<button onclick="clima()">enviar</button>
+</div>
 </body>
 </html>
