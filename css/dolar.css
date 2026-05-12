@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(145, 145, 252);
+}
+.card{
+    background-color: rgb(241, 241, 241);
+    width: 250px;
+    height: 290px;
+    text-align: center;
+    padding: 3px;
+}
+.container{
+    display: flex;
+    gap: 40px;
+}
